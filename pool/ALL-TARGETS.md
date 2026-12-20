@@ -37,7 +37,7 @@
 | A3(9,4,8) | 58 | **59** | 58 TIE | wall cost=1 |
 | A3(9,5,6) | 42 | **43** | 39 |  |
 
-## D3 — ID-distance 3 (engine লাগবে (full_attack_d3.py আংশিক)) — 14টা
+## D3 — ternary ID-distance (engine ✅ d3-hunt: mk_graph_d3.c + a9tabu) — 14টা
 
 | প্রবলেম | Craftly | টার্গেট | আমাদের best | নোট |
 |---|---|---|---|---|
